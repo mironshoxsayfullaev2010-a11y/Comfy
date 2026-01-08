@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@layer components {
+  .container {
+    @apply mx-auto max-w-6xl px-8;
+  }
+}
