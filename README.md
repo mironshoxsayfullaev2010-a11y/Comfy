@@ -1,16 +1,32 @@
-# React + Vite
+# Comfy
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My first big front-end project: a furniture store website built with React and Tailwind CSS.
 
-Currently, two official plugins are available:
+**Live demo:** https://comfy-delta.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Pages
 
-## React Compiler
+- **Home**: landing page
+- **About**: information about the store
+- **Products**: search and filter panel (category, country, sort order). The filter form is built, connecting it to real product data is the next step
+- **Login / Register**: authentication forms built with React Hook Form
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech stack
 
-## Expanding the ESLint configuration
+React 19 · Vite · Tailwind CSS 4 · daisyUI · React Router · TanStack Query · React Hook Form · Lucide and React Icons
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Run locally
+
+~~~bash
+git clone https://github.com/mironshoxsayfullaev2010-a11y/Comfy.git
+cd Comfy
+npm install
+npm run dev
+~~~
+
+## Roadmap
+
+- [ ] Load products from an API and connect the filters
+- [ ] Product details page
+- [ ] Shopping cart
+- [ ] Working login and registration
