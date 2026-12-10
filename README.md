@@ -9,11 +9,11 @@ My first big front-end project: a furniture store website built with React and T
 - **Home**: landing page
 - **About**: information about the store
 - **Products**: search and filter panel (category, country, sort order). The filter form is built, connecting it to real product data is the next step
-- **Login / Register**: authentication forms built with React Hook Form
+- **Login / Register**: form pages. They are not connected to a backend yet
 
 ## Tech stack
 
-React 19 · Vite · Tailwind CSS 4 · daisyUI · React Router · TanStack Query · React Hook Form · Lucide and React Icons
+React 19 · Vite · Tailwind CSS 4 · daisyUI · React Router · TanStack Query · React Hook Form · Lucide and React Icons (some libraries are installed for upcoming features)
 
 ## Run locally
 
@@ -29,4 +29,4 @@ npm run dev
 - [ ] Load products from an API and connect the filters
 - [ ] Product details page
 - [ ] Shopping cart
-- [ ] Working login and registration
+- [ ] Working login and registration with form validation (React Hook Form)
