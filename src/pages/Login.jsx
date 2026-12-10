@@ -1,32 +1,32 @@
-import React from "react";
-
 function Login() {
   return (
     <div className="bg-amber-50">
       <nav className="h-[484px] w-[384px] bg-white container mt-[40px] rounded-[10px] shadow-lg">
         <h1 className="text-center text-3xl font-bold pt-[20px]">Login</h1>
-        <form action="">
-          <label htmlFor="" className="">
-            Email
-          </label>
+        <form onSubmit={(e) => e.preventDefault()}>
+          <label htmlFor="email">Email</label>
           <br />
           <input
+            id="email"
+            name="email"
             type="email"
+            required
             className="border border-gray-300 bg-white rounded-md p-2 h-10 w-[320px]"
           />
           <br /><br />
 
-          <label htmlFor="" className="">
-            Password
-          </label>
+          <label htmlFor="password">Password</label>
           <br />
           <input
-            type="email"
+            id="password"
+            name="password"
+            type="password"
+            required
             className="border border-gray-300 bg-white rounded-md p-2 h-10 w-[320px]"
           />
 
           <button className="btn btn-primary bg-blue-600 text-white rounded-md h-10 uppercase w-[320px] mt-[60px]">
-            Search
+            Login
           </button>
           <button className="btn btn-primary bg-violet-700 text-white rounded-md h-10 uppercase w-[320px] mt-[20px]">
             Guest user
