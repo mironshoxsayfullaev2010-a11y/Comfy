@@ -1,7 +1,6 @@
-import React from "react";
 import Header from "./components/Header";
 import Navbar from "./components/Navbar";
-import { Routes, Route } from "react-router";
+import { Routes, Route } from "react-router-dom";
 import Home from "./pages/Home";
 import About from "./pages/About";
 import Products from "./pages/Products";
